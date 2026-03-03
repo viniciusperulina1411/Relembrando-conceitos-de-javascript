@@ -1,0 +1,32 @@
+1- O que é uma variável?   (é um espaço nomeado na memória 
+do computador usado para armazenar
+dados (como números ou textos) que podem 
+ser alterados durante a execução de um programa.)
+
+2- Diferença entre let, var e const.   (As principais diferenças entre var, let e const no JavaScript 
+referem-se a escopo, reatribuição e hoisting. var tem escopo de função e permite redeclaração, 
+enquanto let e const têm escopo de bloco. let permite reatribuição, mas não redeclaração,
+e const define constantes que não podem ser reatribuídas.)
+
+3- O que é uma função?   (um bloco de construção fundamental, consistindo em 
+um conjunto de instruções reutilizáveis projetadas para realizar uma*/
+tarefa específica ou calcular um valor.)
+ 
+4- O que é um array?    (é um objeto especial utilizado para armazenar 
+uma coleção ordenada de dados em uma única variável.)
+
+5- O que é um objeto?  (é uma estrutura de dados fundamental, 
+agindo como um contêiner para uma coleção de propriedades 
+(pares de chave-valor) e métodos (funções) relacionados.)
+
+6- O que é uma condição (if/else)?   (é um comando de controle 
+de fluxo que permite ao programa tomar decisões.)
+
+7- O que é um laço de repetição?   (é um comando de programação
+que executa um conjunto de instruções múltiplas vezes, 
+automatizando tarefas e reduzindo a repetição de código.)
+
+8- O que é JSON?   (é um formato leve de intercâmbio de dados,
+baseado em texto, usado para armazenar e transportar 
+informações, principalmente entre um servidor e uma 
+aplicação)
